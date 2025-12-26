@@ -1,0 +1,39 @@
+table {
+  margin-left: 600px;
+  margin-top: 150px;
+}
+
+h2 {
+  margin-top: 100px;
+  margin-left: 600px;
+}
+
+h1 {
+  margin-left: 600px;
+}
+
+table {
+  background-color: yellow;
+}
+
+#sir {
+  width: 300px;
+  background-color: green;
+  text-align: center;
+}
+
+h2 {
+  width: 300px;
+  background-color: green;
+  text-align: center;
+}
+
+#title {
+  background-color: red;
+  width: 300px;
+  text-align: center;
+}
+
+body {
+  background: linear-gradient(90deg, blue, aqua, blue);
+}/*# sourceMappingURL=founders.css.map */

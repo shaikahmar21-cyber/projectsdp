@@ -1,0 +1,41 @@
+$jalal:red;
+$muzaffar:blue;
+$tharun:yellow;
+$html:green;
+table{
+    margin-left: 600px;
+    margin-top: 150px;
+}
+h2{
+    margin-top: 100px;
+    margin-left: 600px;
+    
+}
+h1{
+    margin-left: 600px;
+}
+table{
+    background-color: $tharun;
+}
+#sir{
+    @include reuse;
+}
+h2{
+    width: 300px;
+    background-color: $html;
+    text-align: center;
+}
+#title{
+    background-color: $jalal;
+     width: 300px;
+}
+#title{
+    text-align: center;
+}
+body{
+    background: linear-gradient(90deg,blue,aqua,blue);
+}
+@mixin reuse{
+    width: 300px;
+    background-color: $html;
+}

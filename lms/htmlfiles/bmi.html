@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BODY MASS INDEX</title>
+    <link type="text/css" rel="stylesheet" href="../cssfiles/bmi.css">
+</head>
+<body>
+     <button style="background-color: aqua;"><a href="./homepage1.html"><-back</a></button>
+
+<div class="section">
+
+    <div id="container">
+        <div class="color-picker">
+        <h1>KNOW YOUR BMI</h1>
+                <div class="color-btn" style="background-color:#0918e6;" onclick="jalal('#0918e6')"></div>
+                <div class="color-btn" style="background-color:#3cef11;" onclick="jalal('#3cef11')"></div>
+                <div class="color-btn" style="background: color #098f45;" onclick="jalal('#098f45')"></div>
+                <div class="color-btn" style="background-color:#032d65;" onclick="jalal('#032d65')"></div>
+            
+    </div>
+    <div class="rightpanel">
+    
+    <input class="in1" type="text" placeholder="enter your weight in kg" id="inn1"><br><br>
+    <input  class="in2"type="text" placeholder="enter your height in meters" id="inn2"><br><br>
+    <button class="b1" id="btn1" onclick="calcbmi()">KNOW BMI</button><br>
+    <div id="res"></div>
+    </div>
+    </div>
+    
+</div>
+
+<script src="../jsfiles/bmi.js">
+    
+</script>
+</body>
+</html>

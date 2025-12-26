@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Page</title>
+  <link rel="stylesheet" href="../cssfiles/admin.css"></link>
+</head>
+<body>
+
+  <header>
+    <h1>Admin Dashboard</h1>
+  </header>
+
+  <nav>
+   <button><a href="./welcome.html">welcome</a></button>
+   <button><a href="./userspage">Users</a></button>
+   <button><a href="./admin.html">Admin</a></button>
+   <button><a href="./logoutpage.html">Logout</a></button>
+   <button><a href="./homepage1.html">homepage</a></button>
+  </nav>
+
+  <main>
+    <h2>Manage Users</h2>
+    <table id="userTable">
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Role</th>
+        <th>Action</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Alice</td>
+        <td>Admin</td>
+        <td><button>Delete</button></td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Bob</td>
+        <td>User</td>
+        <td><button>Delete</button></td>
+      </tr>
+    </table>
+    <h3>Add New User</h3>
+    <input type="text" id="nameInput" placeholder="Name">
+    <input type="text" id="roleInput" placeholder="Role">
+    <button>Add User</button>
+  </main>
+
+  <footer>
+    <p>©Nutri-Fit 2025</p>
+  </footer>
+</body>
+</html>

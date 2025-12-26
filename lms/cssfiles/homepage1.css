@@ -1,0 +1,101 @@
+.footer{
+    margin: 0;
+    width: 100%;
+    bottom: 0;
+    position: fixed;
+    
+    left: 0;
+    text-align: center;
+}
+
+
+.userlogin{
+    background-color: aqua;
+}
+
+body{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+.section{
+    text-align: left;
+    padding: 50px;
+    background: url(../htmlfiles/back.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 360px;
+    filter:brightness(30px);
+
+}
+.section img{
+    
+    position: absolute;
+    top: 16%;
+    
+    left: 60%;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+
+header{
+    position: absolute;
+    right: 20px;
+    align-items: right;
+}
+
+.login{
+    position: absolute;
+    right: 20px;
+    border-radius: 10px;
+    background-color:white;
+    color: white;
+    align-self: center;
+    list-style: none;
+    text-decoration: none;
+    justify-self: center;
+    padding: 7px;
+    
+}
+
+.login a{
+    text-decoration: none;
+}
+
+
+
+.signup{
+    position: absolute;
+    right: 90px;
+    border-radius: 10px;
+    background-color:white;
+    color: white;
+    align-self: center;
+    list-style: none;
+    padding: 7px;
+    
+    justify-self: center;
+    
+}
+.signup a{
+    text-decoration: none;
+}
+
+.signup:hover{
+    color: red;
+    
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+#nav-bar{
+    background-color: yellow;
+}

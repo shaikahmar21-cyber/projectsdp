@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <link type="text/css" rel="stylesheet" href="../cssfiles/Login.css"></link>
+</head>
+<body>
+    <div class="container">
+        <div class="leftpanel" id="leftpanel">
+            <img src="../htmlfiles/WhatsApp Image 2025-11-11 at 16.58.16_65aeadc6.jpg" alt="Nutri-Fit"></img>
+            <div class="color-picker">
+                <div class="color-btn" style="background-color:#0918e6;" onclick="muzajwal('#0918e6')"></div>
+                <div class="color-btn" style="background-color:#3cef11;" onclick="muzajwal('#3cef11')"></div>
+                <div class="color-btn" style="background: color #ea7b04;" onclick="muzajwal('#ea7b04')"></div>
+                <div class="color-btn" style="background-color:#07ede2;" onclick="muzajwal('#07ede2')"></div>
+            </div>
+
+        </div>
+        <div class="rightpanel">
+            <input type="text" placeholder="enter your username"></input>
+            <input type="password" placeholder="enter your password"></input>
+            <button id="jalal"><a href="./homepage1.html"> Login</a></button>
+        </div>
+    </div>
+    <script>
+        function muzajwal(color)
+        {
+           document.getElementById("leftpanel").style.backgroundColor=color;
+           document.getElementById("jalal").style.backgroundColor=color;
+        }
+    </script>
+</body>
+</html>

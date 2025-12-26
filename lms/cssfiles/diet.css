@@ -1,0 +1,69 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 400px;
+    margin:  auto;
+    padding: 20px;
+    background: url(../htmlfiles/fitness.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #333;
+    text-align: center;
+}
+
+input {
+    width: 80%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 2px solid #05ed2b;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    background-color:#05ed2b;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    
+}
+
+button:hover {
+    background-color: #024605;
+}
+
+#dietplan {
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 18px;
+    color: #05ed2b;
+}
+#navbar{
+    margin-top: 0px;
+    padding-top: 0px;
+    width: 100%;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    border-radius: 5px;
+    position: absolute;
+    left: 20px;
+    background-color: yellow;
+    margin-bottom: 30px;
+    width: 90%;
+    padding: 8px;
+    border-radius: 7px;
+}
+.container{
+    background-color: aquamarine;
+    margin-top: 150px;
+    padding: 13px;
+    border-radius: 12px;
+}
+header{
+    display: flex;
+}

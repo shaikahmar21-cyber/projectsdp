@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>map guide</title>
+    <link rel="stylesheet" type="text/css" href="../cssfiles/mapguide.css">
+</head>
+<body>
+    
+    <h2>Search for our branches</h2>
+    <div class="gap">
+<nav id="nav-bar">
+            <ul>
+              <button><li ><a href="./homepage1.html" >Home page</a></li></button>
+              <button><li><a href="./admin.html" >admin</a></li></button>
+               <button><li><a href="./bmi.html" >BMI</a></li></button>
+                <button><li><a href="./contact.html">Contact</a></li></button>
+                <button class="login-btn"><li><a href="./login.html">login</a></li></button>
+                <button><li><a href="./exercises.html">exercises</a></li></button>
+                <button><li><a href="./diet.html">dietplan</a></li></button>
+            </ul>
+</nav>
+</div>
+    <div class="container">
+  <div class="branch">
+    <h3>Hyderabad Branch</h3>
+    <p>12/A, Jubilee Hills Road No. 36,<br>
+    Near Lotus Bakery, Jubilee Hills,<br>
+    Hyderabad, Telangana 500033<br></p>
+  </div>
+
+  <div class="vij">
+    <h3>Vijayawada Branch</h3>    
+    <p>Shop No. 5, Green Avenue Complex,<br>
+    M.G. Road, Near Bus Stand,<br>
+    Vijayawada, Andhra Pradesh 520010<br></p>
+    </div>
+    <div class="vij">
+    <h3>Bangalore Branch</h3>
+    <p>4th Floor, Orchid Towers,<br>
+    80 Feet Road, Indiranagar,<br>
+    Bengaluru, Karnataka 560038<br></p>
+  </div>
+</div>
+
+
+
+    
+    <div class="maps">
+        <input id="searchbar" type="text" placeholder="enter the location">
+        <button id="btn-apply" onclick="searchlocation()">search</button>
+    </div>
+    <iframe id="mapFrame"
+    src="https://www.google.com/maps?q=KL%20University&output=embed">
+</iframe>
+    <script src="../jsfiles/mapguide.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+.cat1{
+    display: flex;
+    background-color: yellow;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 12px; 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1); 
+    transition: transform 0.3s ease; 
+    min-height: 250px; 
+    text-align: left; 
+}
+.cat2{
+    background-color: red;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 12px; 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1); 
+    transition: transform 0.3s ease; 
+    min-height: 250px; 
+    text-align: left; 
+}
+.cat3{
+    background-color: aquamarine;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 12px; 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1); 
+    transition: transform 0.3s ease; 
+    min-height: 250px; 
+    text-align: left; 
+}
+.cat4{
+    background-color: green;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 12px; 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1); 
+    transition: transform 0.3s ease; 
+    min-height: 250px; 
+    text-align: left; 
+}
+h1{
+    text-align: center;
+    font-size: large;
+}
+.section{
+    display: flex;
+}
+.cat1:hover,.cat2:hover,.cat3:hover,.cat4:hover {
+    transform: translateY(-5px); 
+    background-color: blueviolet;
+    cursor: pointer;
+}
+.cat1,.cat2,.cat3{
+    height: 50%;
+       border: none;
+}
+.cat1 ul{
+    margin-top: 50px;
+    margin-right: 150px;
+}
+.cat1 h2{
+    text-align: center;
+    margin-left: 10px;
+}
+.basic{
+    background-color: blue; 
+}
+body{
+    background: url(../htmlfiles/fitness.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    border-radius: 0px;
+    background-color: yellow;
+}
